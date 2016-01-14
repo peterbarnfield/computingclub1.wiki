@@ -1,6 +1,6 @@
 Welcome to the **computingclub1** wiki!
 
-Here is a list of the things that will be incorporated into my our final program:
+Here is a list of the things that will be incorporated into our final program:
 * Danger rating factor and ability factor
 * pupil names and ratings can be updated
 * check for integer on danger rating
